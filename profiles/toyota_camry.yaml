@@ -1,0 +1,8 @@
+brand: toyota
+model: Camry
+year: 2022
+interface: socketcan
+channel: can0
+bitrate: 500000
+bus_name: HS-CAN
+# dbc_path: dbc/toyota_camry_2022.dbc

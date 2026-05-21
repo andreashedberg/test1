@@ -1,0 +1,8 @@
+brand: volkswagen
+model: Golf
+year: 2021
+interface: socketcan
+channel: can0
+bitrate: 500000
+bus_name: PT-CAN
+# dbc_path: dbc/vw_golf_2021.dbc

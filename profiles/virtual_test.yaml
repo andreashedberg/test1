@@ -1,0 +1,8 @@
+# Virtual interface profile for testing without real hardware.
+# Run: python main.py read --profile profiles/virtual_test.yaml
+brand: generic
+model: test
+interface: virtual
+channel: test
+bitrate: 500000
+dbc_path: dbc/example.dbc
